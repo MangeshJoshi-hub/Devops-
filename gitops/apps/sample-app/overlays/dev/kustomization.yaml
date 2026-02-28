@@ -1,0 +1,7 @@
+resources:
+  - ../../base
+
+images:
+  - name: REPLACE_ME_IMAGE
+    newName: 123456789012.dkr.ecr.us-east-1.amazonaws.com/sample-app
+    newTag: latest
